@@ -1,0 +1,264 @@
+/* ================================
+   Admin Dark Mode – Notika Friendly
+   ================================ */
+
+/* Base */
+body.admin-dark {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+/* Header */
+body.admin-dark .header-top-area,
+body.admin-dark .breadcomb-area {
+    background-color: #020617 !important;
+    color: #e5e7eb;
+}
+
+/* Sidebar / Tabs */
+body.admin-dark .tabs-area,
+body.admin-dark .notika-tab-menu-bg {
+    background-color: #020617;
+}
+
+/* Cards / Panels */
+body.admin-dark .card,
+body.admin-dark .analytics-sparkle-area,
+body.admin-dark .sale-statistic-area,
+body.admin-dark .recent-post-area {
+    background-color: #1f2933;
+    color: #e5e7eb;
+    box-shadow: none;
+    border: 1px solid #334155;
+}
+
+/* Headings */
+body.admin-dark h1,
+body.admin-dark h2,
+body.admin-dark h3,
+body.admin-dark h4,
+body.admin-dark h5,
+body.admin-dark h6 {
+    color: #f9fafb;
+}
+
+/* Tables */
+body.admin-dark table {
+    background-color: #1f2933;
+    color: #e5e7eb;
+}
+
+body.admin-dark table thead {
+    background-color: #020617;
+    color: #f9fafb;
+}
+
+body.admin-dark table tbody tr {
+    border-color: #334155;
+}
+
+body.admin-dark .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #111827;
+}
+
+/* Text */
+body.admin-dark .text-muted {
+    color: #9ca3af !important;
+}
+
+/* Links */
+body.admin-dark a {
+    color: #38bdf8;
+}
+
+body.admin-dark a:hover {
+    color: #7dd3fc;
+}
+
+/* Buttons */
+body.admin-dark .btn {
+    border-color: #475569;
+}
+
+body.admin-dark .btn-info {
+    background-color: #0284c7;
+    border-color: #0284c7;
+}
+
+body.admin-dark .btn-warning {
+    background-color: #d97706;
+    border-color: #d97706;
+}
+
+body.admin-dark .btn-danger {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+/* Inputs */
+body.admin-dark input,
+body.admin-dark textarea,
+body.admin-dark select {
+    background-color: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+body.admin-dark input::placeholder,
+body.admin-dark textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* Dropdowns */
+body.admin-dark .dropdown-menu {
+    background-color: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+body.admin-dark .dropdown-item {
+    color: #e5e7eb;
+}
+
+body.admin-dark .dropdown-item:hover {
+    background-color: #1f2933;
+}
+
+/* White text override */
+body.admin-dark .text-white {
+    color: #f9fafb !important;
+}
+
+/* Dark text override */
+body.admin-dark .text-dark {
+    color: #e5e7eb !important;
+}
+
+/* Light text override */
+body.admin-dark .text-light {
+    color: #9ca3af !important;
+}
+
+/* ================================
+   Notika Dark Mode Fixes (Patch)
+   ================================ */
+
+/* Headings inside widgets */
+body.admin-dark .analytics-edu-wrap h3,
+body.admin-dark .analytics-edu-wrap span,
+body.admin-dark .breadcomb-wp h2,
+body.admin-dark .breadcomb-wp p,
+body.admin-dark .recent-post-title h2,
+body.admin-dark .recent-post-title p {
+    color: #f9fafb !important;
+}
+
+/* Panels / widget headers */
+body.admin-dark .panel-heading,
+body.admin-dark .panel-title,
+body.admin-dark .widget-head-color-box {
+    background-color: #020617 !important;
+    color: #f9fafb !important;
+}
+
+/* Borders */
+body.admin-dark hr,
+body.admin-dark .border-bottom,
+body.admin-dark .border-top {
+    border-color: #334155 !important;
+}
+
+/* Stats numbers */
+body.admin-dark .analytics-sparkle-line h2,
+body.admin-dark .analytics-sparkle-line span {
+    color: #f9fafb !important;
+}
+
+/* Breadcrumb */
+body.admin-dark .breadcomb-area a {
+    color: #7dd3fc;
+}
+
+/* Sidebar icons & text */
+body.admin-dark .notika-tab-menu-bg a,
+body.admin-dark .notika-tab-menu-bg i {
+    color: #e5e7eb;
+}
+
+body.admin-dark .notika-tab-menu-bg a:hover {
+    background-color: #1f2933;
+}
+
+/* Tables hover */
+body.admin-dark table tbody tr:hover {
+    background-color: #1e293b;
+}
+
+/* Alerts */
+body.admin-dark .alert {
+    background-color: #020617;
+    color: #e5e7eb;
+    border-color: #334155;
+}
+
+/* Modal */
+body.admin-dark .modal-content {
+    background-color: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+/* Fix white backgrounds */
+body.admin-dark .bg-white {
+    background-color: #1f2933 !important;
+}
+
+/* ================================
+   TABLES – FINAL FIX (IMPORTANT)
+   ================================ */
+
+/* Table headers */
+body.admin-dark table thead th {
+    color: #f9fafb !important;
+    font-weight: 600;
+    border-color: #334155 !important;
+}
+
+/* Table body cells */
+body.admin-dark table tbody td {
+    color: #e5e7eb !important;
+    border-color: #334155 !important;
+}
+
+/* Text inside tables */
+body.admin-dark table td span,
+body.admin-dark table td small,
+body.admin-dark table td p,
+body.admin-dark table td div {
+    color: #e5e7eb !important;
+}
+
+/* Muted text inside tables */
+body.admin-dark table td .text-muted {
+    color: #9ca3af !important;
+}
+
+/* Icons inside tables */
+body.admin-dark table td i {
+    color: #cbd5f5;
+}
+
+/* Action buttons inside tables */
+body.admin-dark table .btn {
+    color: #f9fafb;
+}
+
+/* Table striped fix */
+body.admin-dark .table-striped tbody tr:nth-of-type(even) {
+    background-color: #1f2933;
+}
+
+/* Table hover clarity */
+body.admin-dark table tbody tr:hover td {
+    color: #f9fafb !important;
+}

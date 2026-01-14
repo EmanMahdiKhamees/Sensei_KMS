@@ -1,0 +1,24 @@
+/* ===== Frontend Dark Mode ===== */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #eaeaea;
+}
+
+body.dark-mode .navbar {
+    background-color: #0f766e !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .article-card {
+    background-color: #1e1e1e;
+    color: #eaeaea;
+}
+
+body.dark-mode .text-muted {
+    color: #9ca3af !important;
+}
+
+body.dark-mode .text-white {
+    color: #eaeaea !important;
+}

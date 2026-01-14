@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\resources",
+    "\\resources\\views",
+    "\\resources\\views\\admin",
+    "\\resources\\views\\admin\\articles"
+  ],
+  "SelectedNode": "\\resources\\views\\admin\\articles\\index.blade.php",
+  "PreviewInSolutionExplorer": false
+}

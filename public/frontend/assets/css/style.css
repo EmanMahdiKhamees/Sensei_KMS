@@ -1,0 +1,64 @@
+body {
+    background: #f4f7f9;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* شريط علوي بنفس ألوان Notika */
+.navbar-main {
+    background: #00C292;
+}
+
+/* كروت المقالات والتصنيفات */
+.article-card {
+    border-radius: 12px;
+    background: #fff;
+    transition: .2s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .08);
+    overflow: hidden;
+    /* عشان الصورة تاخذ نفس radius الكارد */
+}
+
+.article-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+    transform: translateY(-3px);
+}
+
+.article-card h5 {
+    color: #00C292;
+    font-weight: 700;
+}
+
+/* حاوية الصورة (ثابتة لكل الكروت) */
+.article-thumb-wrapper {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* الصورة داخل الكارد */
+.article-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Rating */
+.rating-stars .star {
+    transition: color 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+.rating-stars .star:hover {
+    transform: scale(1.3);
+}
+
+.rating-container {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: nowrap;
+}
+
+.rating-container small {
+    font-size: 12px;
+}
